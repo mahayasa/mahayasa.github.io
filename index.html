@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -12,7 +12,7 @@
   (function(){
     var t = null;
     try{ t = localStorage.getItem('theme'); }catch(e){}
-    if(t !== 'light' && t !== 'dark') t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+    if(t !== 'light' && t !== 'dark') t = 'light';
     document.documentElement.setAttribute('data-theme', t);
   })();
 </script>
@@ -231,6 +231,15 @@
     .news td{ padding: 0 0 10px; }
   }
 
+  /* Experience / Education */
+  .cv{ list-style: none; margin: 0; padding: 0; }
+  .cv li{ display: flex; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .cv li:last-child{ border-bottom: 0; }
+  .cv .logo{ flex: none; width: 44px; height: 44px; object-fit: contain; border-radius: 8px; background: #fff; padding: 4px; border: 1px solid var(--line); }
+  .cv-role{ font-weight: 700; }
+  .cv-org{ color: var(--soft); font-size: 15px; }
+  .cv-when{ color: var(--soft); font-size: 13.5px; margin-top: 1px; }
+
   /* Publications */
   .pubs{ list-style: none; margin: 0; padding: 0; }
   .pub{
@@ -413,16 +422,46 @@
       <li>Synthetic data generation for health and genome data 🧬</li>
       <li>Tabular generative AI (GANs, diffusion and ensemble models) 📊</li>
       <li>Bioinformatics and gene expression analysis 🔬</li>
+      <li>Building <a href="https://github.com/neurotabs" target="_blank" rel="noopener">NeuroTabs</a>, a Bio-Tabular AI model platform 🧠</li>
     </ul>
 
-    <h2 class="sec">Currently</h2>
-    <table class="news">
-      <tbody>
-        <tr><th>May 2027</th><td><b>[Visiting researcher]</b> Faculty of Information Technology, <a href="https://www.jyu.fi/en" target="_blank" rel="noopener">University of Jyväskylä</a>, Finland. <span class="status-badge up">New</span></td></tr>
-        <tr><th>Now</th><td><b>[Postdoc]</b> Postdoctoral Researcher at Chulalongkorn University, Thailand.</td></tr>
-        <tr><th>Soon</th><td><b>[Models]</b> Building <a href="https://github.com/neurotabs" target="_blank" rel="noopener">NeuroTabs</a>, a Bio-Tabular AI model platform.</td></tr>
-      </tbody>
-    </table>
+    <h2 class="sec">Experience</h2>
+    <ul class="cv">
+      <li>
+        <img class="logo" src="image/logos/jyu.png" alt="University of Jyväskylä logo" width="44" height="44">
+        <div><div class="cv-role">Visiting Researcher <span class="status-badge up">New</span></div>
+        <div class="cv-org">Faculty of Information Technology, <a href="https://www.jyu.fi/en" target="_blank" rel="noopener">University of Jyväskylä</a>, Finland</div>
+        <div class="cv-when">May 2027</div></div>
+      </li>
+      <li>
+        <img class="logo" src="image/logos/chula.jpg" alt="Chulalongkorn University logo" width="44" height="44">
+        <div><div class="cv-role">Postdoctoral Researcher</div>
+        <div class="cv-org">Department of Mathematics and Computer Science, <a href="https://www.chula.ac.th/en/" target="_blank" rel="noopener">Chulalongkorn University</a>, Thailand</div>
+        <div class="cv-when">2026 – Present</div></div>
+      </li>
+      <li>
+        <img class="logo" src="image/logos/fcu.png" alt="Feng Chia University logo" width="44" height="44">
+        <div><div class="cv-role">Research Intern</div>
+        <div class="cv-org">Department of Information Engineering and Computer Science, <a href="https://www.fcu.edu.tw/wSite/mp?mp=2" target="_blank" rel="noopener">Feng Chia University</a>, Taiwan</div>
+        <div class="cv-when">09/2024 – 11/2024</div></div>
+      </li>
+    </ul>
+
+    <h2 class="sec">Education</h2>
+    <ul class="cv">
+      <li>
+        <img class="logo" src="image/logos/kku.png" alt="Khon Kaen University logo" width="44" height="44">
+        <div><div class="cv-role">PhD</div>
+        <div class="cv-org">College of Computing, <a href="https://www.kku.ac.th/en" target="_blank" rel="noopener">Khon Kaen University</a>, Thailand</div>
+        <div class="cv-when">2022 – 2025</div></div>
+      </li>
+      <li>
+        <img class="logo" src="image/logos/unud.png" alt="Udayana University logo" width="44" height="44">
+        <div><div class="cv-role">Bachelor and Master</div>
+        <div class="cv-org"><a href="https://www.unud.ac.id/" target="_blank" rel="noopener">Udayana University</a>, Indonesia</div>
+        <div class="cv-when">2010 – 2017</div></div>
+      </li>
+    </ul>
   </section>
 
   <!-- ===== Research ===== -->
